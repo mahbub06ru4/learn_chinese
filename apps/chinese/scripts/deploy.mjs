@@ -1,4 +1,4 @@
-// Builds the site and publishes it to <repo root>/docs/ (GitHub Pages: main branch, /docs folder, custom domain learn_chinese.khoozo.com).
+// Builds the site and publishes it to <repo root>/docs/ (GitHub Pages: main branch, /docs folder, custom domain skilldev_chinese.khoozo.com).
 // Only that one folder is replaced; nothing else in the repo is touched.
 import { execSync } from 'node:child_process';
 import { cpSync, existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -18,5 +18,5 @@ if (!html.includes('src="/assets/')) throw new Error('Built index.html does not 
 rmSync(target, { recursive: true, force: true });
 cpSync(dist, target, { recursive: true });
 writeFileSync(resolve(target, '.nojekyll'), '');
-writeFileSync(resolve(target, 'CNAME'), 'learn_chinese.khoozo.com\n');
+writeFileSync(resolve(target, 'CNAME'), 'skilldev_chinese.khoozo.com\n');
 console.log('Published to', target);
