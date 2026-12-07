@@ -3,10 +3,10 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import path from 'node:path';
 
-// Served from https://<host>/chinese/ (GitHub Pages sub-path). Hash routing is used,
+// Served from the root of learn_chinese.khoozo.com (GitHub Pages, custom domain). Hash routing is used,
 // so no server-side fallback is needed.
 export default defineConfig({
-  base: '/chinese/',
+  base: '/',
   plugins: [react()],
   resolve: {
     alias: {
