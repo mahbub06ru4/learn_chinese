@@ -122,6 +122,10 @@ export function AppShell() {
         </main>
       </div>
 
+      <footer className="border-t border-border px-4 pb-24 pt-4 text-center text-xs text-muted-foreground print:hidden lg:pb-6">
+        <p>&copy; {new Date().getFullYear()} SkillDev Academy. All rights reserved. · সর্বস্বত্ব সংরক্ষিত।</p>
+      </footer>
+
       <nav aria-label="Quick" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-border bg-card lg:hidden">
         {BOTTOM_NAV.map((p) => {
           const n = NAV.find((x) => x.path === p)!;
