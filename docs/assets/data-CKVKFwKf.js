@@ -1,1 +1,0 @@
-import{b as e,t,x as n}from"./index-BLmEjg5J.js";var r=n(e(),1),i,a=()=>i??=t(()=>import(`./characters-Dv2Am_6Z.js`).then(e=>e.default),[]);function o(){let[e,t]=(0,r.useState)(null),[n,i]=(0,r.useState)(!1);return(0,r.useEffect)(()=>{a().then(t,()=>i(!0))},[]),{data:e,failed:n}}export{o as n,a as t};

@@ -103,7 +103,7 @@ export function AppShell() {
             <Menu className="h-5 w-5" aria-hidden />
           </Button>
           <Link to="/" className="flex items-center gap-2 font-semibold">
-            <img src="/skilldev-icon.png" alt="" width="37" height="32" className="h-8 w-auto" decoding="async" aria-hidden />
+            <img src="/skilldev-icon.png" alt="" width="36" height="36" className="h-9 w-9" decoding="async" aria-hidden />
             <span>Mandarin Mastery <span className="text-primary">180</span></span>
           </Link>
           <div className="ml-auto flex items-center gap-1">
